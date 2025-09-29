@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pyserial
+vispy
+PyQt6
+keyboard
+pandas
